@@ -1,0 +1,21 @@
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    font-size: 18px;
+    margin: 24px;
+}
+button {
+    background-color: #009688;
+    color: white;
+    font-size: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #2e3c3a;
+}
+#output {
+    margin-top: 18px;
+    font-weight: bold;
+}
